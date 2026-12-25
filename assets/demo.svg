@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="536" viewBox="0 0 560 536" role="img" aria-label="Month Calendar terminal session">
+<rect x=".5" y=".5" width="559" height="535" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 36V11A10 10 0 0 1 11 1H549A10 10 0 0 1 559 11V36Z" fill="#161b22"/>
+<rect x="1" y="36" width="558" height="2" fill="#818cf8"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f57"/><circle cx="40" cy="19" r="6" fill="#febc2e"/><circle cx="60" cy="19" r="6" fill="#28c840"/>
+<text x="280.0" y="23" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="13">month-calendar</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">
+<text x="24" y="64" xml:space="preserve" style="white-space:pre"><tspan fill="#8b949e">$ python3 main.py</tspan></text>
+<text x="24" y="104" xml:space="preserve" style="white-space:pre">1) Month  2) Day of the week  3) Days between  q) Quit: <tspan fill="#818cf8" font-weight="bold">1</tspan></text>
+<text x="24" y="144" xml:space="preserve" style="white-space:pre">Year and month: <tspan fill="#818cf8" font-weight="bold">2026 12</tspan></text>
+<text x="24" y="164" xml:space="preserve" style="white-space:pre">       December 2026</text>
+<text x="24" y="184" xml:space="preserve" style="white-space:pre">Mon Tue Wed Thu Fri Sat Sun</text>
+<text x="24" y="204" xml:space="preserve" style="white-space:pre">      1   2   3   4   5   6</text>
+<text x="24" y="224" xml:space="preserve" style="white-space:pre">  7   8   9  10  11  12  13</text>
+<text x="24" y="244" xml:space="preserve" style="white-space:pre"> 14  15  16  17  18  19  20</text>
+<text x="24" y="264" xml:space="preserve" style="white-space:pre"> 21  22  23  24  25  26  27</text>
+<text x="24" y="284" xml:space="preserve" style="white-space:pre"> 28  29  30  31</text>
+<text x="24" y="324" xml:space="preserve" style="white-space:pre">1) Month  2) Day of the week  3) Days between  q) Quit: <tspan fill="#818cf8" font-weight="bold">2</tspan></text>
+<text x="24" y="344" xml:space="preserve" style="white-space:pre">Year, month and day: <tspan fill="#818cf8" font-weight="bold">1947 8 15</tspan></text>
+<text x="24" y="364" xml:space="preserve" style="white-space:pre">Friday</text>
+<text x="24" y="404" xml:space="preserve" style="white-space:pre">1) Month  2) Day of the week  3) Days between  q) Quit: <tspan fill="#818cf8" font-weight="bold">3</tspan></text>
+<text x="24" y="424" xml:space="preserve" style="white-space:pre">From (year month day): <tspan fill="#818cf8" font-weight="bold">2026 1 1</tspan></text>
+<text x="24" y="444" xml:space="preserve" style="white-space:pre">To   (year month day): <tspan fill="#818cf8" font-weight="bold">2026 12 25</tspan></text>
+<text x="24" y="464" xml:space="preserve" style="white-space:pre">358 days</text>
+<text x="24" y="504" xml:space="preserve" style="white-space:pre">1) Month  2) Day of the week  3) Days between  q) Quit: <tspan fill="#818cf8" font-weight="bold">q</tspan></text>
+</g>
+</svg>
